@@ -1,7 +1,9 @@
 
 html, body{
+  font-family:Garamond;
+  
   height:100%;
-  font-family:Arial;
+  
   margin:0 auto;
 }
 a{
@@ -11,6 +13,8 @@ a{
 
 
 .container{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  
   display:flex;
 }
 
