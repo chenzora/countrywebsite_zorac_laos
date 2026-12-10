@@ -34,7 +34,7 @@ a{
 nav a{
 
   text-align:center;
-  padding:10px;
+  
   transition:0.5s;
   flex: 1;
 }
@@ -47,11 +47,11 @@ nav a:hover{
 #banner{
   background-color:#0a314d;
   color:white;
-  padding:20px;
+  
   
 }
 #body{
-  padding:50px;
+  
   
 }
 #links{
@@ -66,8 +66,38 @@ nav a:hover{
 }
 .main{
   background-image: url("imgs/laosbg.jpg");
-  height: 480px;
+  height: 590px;
+  width: 1920px;
+  color: white;
+  
 }
 #title{
   font-size: 100px;
+  padding-bottom: 1000px;
+  padding-left: 820px;
+
+}
+#ggferkinflag{
+  padding-top: 100px;
+  padding-left: 850px;
+
+}
+
+.intro{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  border: solid 1px #062135;
+  border-radius: 5px;
+  margin: 10px;
+  flex: 1;
+  background-color: #0a314d;
+  color: white;
+}
+
+.container{
+  display: flex;
+
 }
