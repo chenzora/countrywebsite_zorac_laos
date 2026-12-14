@@ -50,8 +50,9 @@ nav a:hover{
   
   
 }
-#body{
-  
+.skinny{
+  height: 100px;
+  width: 100px;
   
 }
 #links{
@@ -111,7 +112,13 @@ nav a:hover{
   border: solid 1px #062135;
   border-radius: 5px;
   margin: 10px;
-  flex: 1;
+  flex: 3;
   background-color: #0a314d;
   color: white;
+}
+
+.images img{
+  height: 400px;
+  width: 300px;
+  padding: 12px;
 }
