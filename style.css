@@ -5,14 +5,14 @@ html, body{
 }
 a{
   text-decoration:none;
-  background-color:#09236b;
-  color: rgb(105, 136, 204);
+  background-color:#0a314d;
+  color: rgb(162, 172, 196);
+  font-size: 20px;
 }
 
 
 .container{
   font-family:Verdana, Geneva, Tahoma, sans-serif;
-  
   display:flex;
 }
 
@@ -28,14 +28,15 @@ a{
 }
 
 nav{
-  height: 100px;
+  height: 50px;
+  /* padding: 20px; */
 
 }
 
 nav a{
   text-align:center;
-  transition:0.5s;
   flex: 1;
+  padding: 15px;
 }
 nav a:hover{
     background-color:rgb(172, 46, 46);
@@ -44,10 +45,10 @@ nav a:hover{
     flex: 1;
 }
 
-#links{
+/* #links{
   padding:50px;
   
-}
+} */
 #footer{
   background-color:rgb(172, 46, 46);
   color:white;
@@ -58,17 +59,14 @@ nav a:hover{
   background-image: url("imgs/laosbg.jpg");
   background-size: cover;
   color: white;
+  height:500px;
   
 }
 #title{
   font-size: 100px;
-  padding-bottom: 1000px;
-  padding-left: 820px;
 
 }
 #ggferkinflag{
-  padding-top: 100px;
-  padding-left: 850px;
   height: 100px;
 
 }
@@ -87,10 +85,6 @@ nav a:hover{
   color: white;
 }
 
-.container{
-  display: flex;
-
-}
 
 .images{
   display: flex;
