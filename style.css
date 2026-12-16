@@ -49,13 +49,26 @@ nav a:hover{
   padding:50px;
   
 } */
-#footer{
+#footerfood{
+  background-color:rgb(172, 46, 46);
+  color:white;
+  padding:20px;  
+}
+
+#footerindex{
   background-color:rgb(172, 46, 46);
   color:white;
   padding:20px;
+}
+#mainindex{
+  background-image: url("imgs/laosbg.jpg");
+  background-size: cover;
+  color: white;
+  height:500px;
   
 }
-#main{
+
+#mainfood{
   background-image: url("imgs/laosbg.jpg");
   background-size: cover;
   color: white;
@@ -105,4 +118,9 @@ nav a:hover{
   height: 400px;
   width: 350px;
   padding: 12px;
+}
+
+.indextext{
+  font-size: 20px;
+  padding: 30px;
 }
